@@ -154,7 +154,7 @@ function App() {
             />
           </div>
           <div className="bmi-flex-container1">
-            <label htmlFor="">Enter your height in centimeters:</label>
+            <label htmlFor="">Enter your height in centimeters (cm):</label>
             <input
               type="text"
               name="weight"
